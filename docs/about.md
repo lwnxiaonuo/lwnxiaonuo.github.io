@@ -32,8 +32,8 @@ lastUpdated: true
 
 <div class="contact-box">
 
-- **GitHub**：在右上角导航可以跳转（记得在配置里换成你自己的主页）
-- **抖音**：把你的抖音主页链接放在这里
+- **GitHub**：[github.com/lwnxiaonuo](https://github.com/lwnxiaonuo) —— 我的代码和开源项目都在这里
+- **抖音**：搜索「倔犟小诺」，能看到我分享的技术作品和心得
 
 </div>
 

@@ -96,7 +96,7 @@ export default defineConfig({
       label: '本页目录'
     },
 
-    // 社交链接 —— 把链接换成你自己的
+    // 社交链接
     socialLinks: [
       { icon: 'github', link: 'https://github.com/lwnxiaonuo' }
     ],
