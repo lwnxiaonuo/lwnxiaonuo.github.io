@@ -76,7 +76,7 @@ Cloudflare 会自动重新构建并发布，几十秒后线上就是新的。
 
 ### 第四步（可选）：绑自己的域名
 
- bought 一个域名后（如阿里云、腾讯云，约几十元/年），在 Cloudflare Pages 项目的 **Custom domains** 里添加域名，按提示去域名商那里改 DNS 解析即可，HTTPS 证书 Cloudflare 自动配。
+买一个域名后（如阿里云、腾讯云，约几十元/年），在 Cloudflare Pages 项目的 **Custom domains** 里添加域名，按提示去域名商那里改 DNS 解析即可，HTTPS 证书 Cloudflare 自动配。
 
 ## 关于抖音引流
 
