@@ -3,8 +3,8 @@ import { defineConfig } from 'vitepress'
 // 站点配置：https://vitepress.dev/reference/site-config
 export default defineConfig({
   lang: 'zh-CN',
-  title: '倔强小诺的个人站',
-  description: '倔强小诺的技术自留地：记录技术干货、项目复盘与思考',
+  title: '倔犟小诺的个人站',
+  description: '倔犟小诺的技术自留地：记录技术干货、项目复盘与思考',
   lastUpdated: true,
   cleanUrls: true,
 
@@ -98,13 +98,13 @@ export default defineConfig({
 
     // 社交链接 —— 把链接换成你自己的
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/你的用户名' }
+      { icon: 'github', link: 'https://github.com/lwnxiaonuo' }
     ],
 
     // 页脚
     footer: {
       message: '用 Markdown 写作 · 用 VitePress 生成 · 记录有价值的每一件事',
-      copyright: 'Copyright © 2026 倔强小诺'
+      copyright: 'Copyright © 2026 倔犟小诺'
     },
 
     // 上下篇

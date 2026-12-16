@@ -51,7 +51,7 @@ const recent = [
     <section class="hero">
       <div class="hero-inner">
         <div class="badge">技术干货 · 持续更新</div>
-        <h1>你好，我是<span>倔强小诺</span></h1>
+        <h1>你好，我是<span>倔犟小诺</span></h1>
         <p class="hero-sub">
           这里是我的技术自留地。把面试八股、AI Agent 实战、项目复盘和踩坑心得<br class="br-desktop" />
           都整理成能反复查阅的文章，也记录一个普通开发者的成长轨迹。
